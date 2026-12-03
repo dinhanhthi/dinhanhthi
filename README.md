@@ -23,6 +23,7 @@ Projects I’m working on (All are open source):
 - 👥 **[face-grouper](https://github.com/Coprimal/face-grouper)** - A CLI tool that groups photos and videos by person using offline face recognition
 - 😊 **[FastMoji](https://github.com/Coprimal/FastMoji)** - A simple, fast way to insert emoji on macOS
 - 🌿 **[Histq](https://github.com/Coprimal/Histq)** - A native macOS git client that drives the git you already have
+- 💬 **[LocalChat](https://github.com/Coprimal/LocalChat)** - Chat with everyone on your Wi-Fi: one command hosts a chat server, everyone else joins from a browser
 - 🐶 **[Memlore](https://memlore.app)** - A cross-platform, privacy-first, local-first journal — with rich, optional AI
 - 🖥️ **[OpenDisplay](https://github.com/Coprimal/OpenDisplay)** - Unlock Flexible HiDPI scaling and manage your screens on macOS
 - 🪄 **[PopGuy](https://github.com/Coprimal/PopGuy)** - A guy pops up from your selected text with magic
