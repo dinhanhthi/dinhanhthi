@@ -22,6 +22,7 @@ Projects I’m working on (All are open source):
 - 🔊 **[EchoDiar](https://github.com/Coprimal/EchoDiar)** - Offline-first meeting transcription with speaker diarization for Google Meet, Teams, Zoom, plus local or API-powered AI summarization and Q&A.
 - 👥 **[face-grouper](https://github.com/Coprimal/face-grouper)** - A CLI tool that groups photos and videos by person using offline face recognition
 - 😊 **[FastMoji](https://github.com/Coprimal/FastMoji)** - A simple, fast way to insert emoji on macOS
+- 🪶 **[FlyPad](https://github.com/Coprimal/FlyPad)** - A floating scratchpad for code and Markdown, always one click away on macOS
 - 🌿 **[Histq](https://github.com/Coprimal/Histq)** - A native macOS git client that drives the git you already have
 - 💬 **[LocalChat](https://github.com/Coprimal/LocalChat)** - Chat with everyone on your Wi-Fi: one command hosts a chat server, everyone else joins from a browser
 - 🐶 **[Memlore](https://memlore.app)** - A cross-platform, privacy-first, local-first journal — with rich, optional AI
